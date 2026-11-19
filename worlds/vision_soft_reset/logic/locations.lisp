@@ -2,7 +2,7 @@
  (location "Decryptor: Charge Shot"     100
            :region "Ship"
            :decryptor-id "CHARGE_SHOT"
-           :coords '(22 19))
+           :coords '(22 18))
  (location "Decryptor: Charge Magnet"   101
            :region "Ship"
            :condition charge-wall
