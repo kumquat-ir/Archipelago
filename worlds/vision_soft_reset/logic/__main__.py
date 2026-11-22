@@ -44,7 +44,7 @@ render("locations.template.py", this_dir.parent / "locations.py",
        option_location_regions=option_location_regions,
        option_location_rules=option_location_rules)
 
-if (this_dir / "mod").exists:
+if (this_dir / "mod").exists():
     mod_data_defs.use()
     (decryptor_items, card_items, phase_amounts) = interpreter.parse_file(this_dir / "items.lisp")
     (decryptor_locations, card_locations, ambush_locations, health_locations, phase_locations, orb_locations) = interpreter.parse_file(this_dir / "logic.lisp")
@@ -61,7 +61,7 @@ if (this_dir / "mod").exists:
 else:
     print("Not rendering mod files, logic/mod not found")
 
-if (this_dir / "tracker").exists:
+if (this_dir / "tracker").exists():
     tracker_defs.use()
     (item_mapping, item_data) = interpreter.parse_file(this_dir / "items.lisp")
     render("item_mapping.template.lua", this_dir / "tracker" / "scripts" / "autotracking" / "item_mapping.lua",
