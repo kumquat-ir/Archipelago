@@ -175,6 +175,8 @@
            :coords '(3 19))
  (location "Card 15: Royalrose"  215
            :region "Upper Floatlands"
+           :condition (or both-vertical
+                          spin-double)
            :card-id 16
            :coords '(11 30))
  (location "Card 16: Rupo"       216
