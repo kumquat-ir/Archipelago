@@ -55,7 +55,7 @@
  (item "Spin Double"       118 'progression
        :pool-option "extra_decryptors"
        :decryptor-id "SPIN_DOUBLE")
- (item "Twister Jump"      119 'filler
+ (item "Twister Jump"      119 'filler ;; turns out this does nothing. keep it here to not break things
        :pool-option false
        :decryptor-id "SPIN_DODGE_JUMP")
  (item "Chamber Focus"     120 'useful

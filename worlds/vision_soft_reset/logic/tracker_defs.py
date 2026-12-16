@@ -245,9 +245,7 @@ def region_list(*regions: RegionInfo) -> dict[str, dict]:
     entrances: list[RegionInfo] = []
     for region in regions:
         for connection in region.connections:
-            if connection not in reverse_connections:
-                reverse_connections[connection] = {}
-            reverse_connections[connection][region.name] = region.connections[connection]
+            reverse_connections.setdefault(connection, {})[region.name] = region.connections[connection]
 
             if (region.name, connection) in entrances_to_generate:
                 entrances.append(RegionInfo(f"{region.name} -> {connection}", {}, [And.of(region_access(region.name), region.connections[connection])]))
