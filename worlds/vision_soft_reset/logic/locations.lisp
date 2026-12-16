@@ -91,7 +91,8 @@
            :condition (and both-vertical
                            virus)
            :decryptor-id "VIRUS_WIPE"
-           :tracker-group "Post-Glitch Fight")
+           :tracker-group "Post-Glitch Fight"
+           :coords '(32 10))
  (location "Decryptor: Double Shot"     117
            :region "Mountain Water Run"
            :condition (items "Speed Boost")
@@ -160,7 +161,8 @@
                           (and (entrance? "Under Beach" "Above Orb A")
                                (items "Spin Dodge")))
            :card-id 13
-           :tracker-group "Cotto Cards")
+           :tracker-group "Cotto Cards"
+           :coords '(5 17))
  (location "Card 13: Drilbas"    213
            :region "Left of Ship"
            :condition both-vertical
@@ -193,7 +195,8 @@
            :region "Underwater"
            :condition larva-mode
            :card-id 19
-           :tracker-group "Ghostily Chase")
+           :tracker-group "Ghostily Chase"
+           :coords '(2 11))
  (location "Card 19: Sherivice"  219
            :region "Right Floatlands"
            :card-id 20
@@ -205,7 +208,8 @@
                            (or (option 'RequireBossCards false)
                                (items "Card: Griger")))
            :card-id 21
-           :tracker-group "Griger Fight")
+           :tracker-group "Griger Fight"
+           :coords '(14 18))
  (location "Card 21: Solatia"    221
            :region "Solatia"
            :card-id 22
@@ -234,7 +238,8 @@
  (location "Card 23: Oracle"     223
            :region "Orb D"
            :card-id 24
-           :tracker-group "Orb D")
+           :tracker-group "Orb D"
+           :coords '(32.5 12.5))
  (location "Card 24: Oracle-L"   224
            :region "Ship"
            :condition larva-mode
@@ -324,7 +329,8 @@
            :region "Upper Mountain"
            :include-option "add_physical"
            :phase-upgrade-id "PU3"
-           :tracker-group "Save Point Wall")
+           :tracker-group "Save Point Wall"
+           :coords '(25 30))
  (location "Orb A" 408
            :region "Orb A"
            :condition (or (items "Spin Dodge")

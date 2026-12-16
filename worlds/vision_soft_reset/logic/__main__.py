@@ -47,7 +47,7 @@ render("locations.template.py", this_dir.parent / "locations.py",
 if (this_dir / "mod").exists():
     mod_data_defs.use()
     (decryptor_items, card_items, phase_amounts) = interpreter.parse_file(this_dir / "items.lisp")
-    (decryptor_locations, card_locations, ambush_locations, health_locations, phase_locations, orb_locations) = interpreter.parse_file(this_dir / "logic.lisp")
+    ((region_data, entrances), (location_rules, location_completion, decryptor_locations, card_locations, ambush_locations, health_locations, phase_locations, orb_locations)) = interpreter.parse_file(this_dir / "logic.lisp")
     render("Data.template.cs", this_dir / "mod" / "Data.cs",
            decryptor_items=decryptor_items,
            decryptor_locations=decryptor_locations,
@@ -58,6 +58,11 @@ if (this_dir / "mod").exists():
            health_locations=health_locations,
            phase_locations=phase_locations,
            orb_locations=orb_locations)
+    render("MapData.template.cs", this_dir / "mod" / "MapData.cs",
+           location_rules=location_rules,
+           location_completion=location_completion,
+           region_data=region_data,
+           entrances=entrances)
 else:
     print("Not rendering mod files, logic/mod not found")
 
