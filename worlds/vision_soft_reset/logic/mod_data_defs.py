@@ -85,7 +85,9 @@ def location_list(*locations: LocationInfo):
         prefix = ""
         if location.id is not None:
             location_completion.setdefault(coords, {})[location.id] = location.include_option
-            prefix = f"!found({location.id}) && "
+            prefix += f"!found({location.id}) && "
+            if location.include_option is not None:
+                prefix += f"option(\"{location.include_option}\", true) && "
 
         location_rules.setdefault(coords, []).append(
              prefix + region_access(location.region) + " && " + (location.condition or "true")
