@@ -195,6 +195,7 @@ LOCATION_RULES: dict[str, Rule] = {
     "Card 12: Cottocache": (HasAll("Speed Boost", "Wall Run") | (CanReachEntrance("Under Beach -> Above Orb A") & Has("Spin Dodge"))),
     "Card 13: Drilbas": HasAll("Wall Run", "Spin Dodge"),
     "Card 14: Jinvell": HasAll("Speed Boost", "Wall Run", "Spin Dodge"),
+    "Card 15: Royalrose": (HasAll("Wall Run", "Spin Dodge") | HasAll("Spin Dodge", "Spin Double")),
     "Card 16: Rupo": HasAll("Speed Boost", "Wall Run"),
     "Card 17: Froesburn": Has("Strip Suit"),
     "Card 18: Ghostily": Has("Strip Suit"),
