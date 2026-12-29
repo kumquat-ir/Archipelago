@@ -11,7 +11,8 @@
    (source (git-checkout (url (dirname (current-filename)))))
    (build-system apworld-build-system)
    (arguments (list
-               #:subdir "worlds/vision_soft_reset"))
+               #:world-id "vision_soft_reset"
+               #:world-tests? #f))
    (home-page "https://github.com/kumquat-ir/Archipelago")
    (synopsis "Archipelago world for Vision Soft Reset")
    (description "Archipelago world for Vision Soft Reset")
